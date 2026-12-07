@@ -113,6 +113,51 @@ export default function Page() {
         servono entrambi, per domande diverse.
       </p>
 
+      <h2>Lo stesso cantiere, dal margine di contribuzione al margine pieno</h2>
+      <p>
+        Riprendiamo il cantiere da 120.000 € dell'esempio. I numeri sono d'esempio, scelti per far
+        tornare i conti: l'impresa ha 180.000 € l'anno di costi di struttura (sede, amministrazione,
+        compenso del titolare), 1.500.000 € di ricavi annui e 12.000 ore di manodopera diretta. Il
+        cantiere ne ha assorbite 1.000. La quota di struttura si può caricare in due modi, e conviene
+        guardarli entrambi.
+      </p>
+      <div className="not-prose my-8 overflow-x-auto">
+        <table className="w-full text-left text-sm border-collapse">
+          <thead>
+            <tr className="border-b border-line">
+              <th scope="col" className="py-2 pr-4 font-semibold text-navy-900">Voce</th>
+              <th scope="col" className="py-2 pr-4 font-semibold text-navy-900 text-right">Quota sui ricavi</th>
+              <th scope="col" className="py-2 font-semibold text-navy-900 text-right">Quota sulle ore</th>
+            </tr>
+          </thead>
+          <tbody className="text-muted">
+            <tr className="border-b border-line"><td className="py-2 pr-4">Ricavi della commessa</td><td className="py-2 pr-4 text-right">120.000 €</td><td className="py-2 text-right">120.000 €</td></tr>
+            <tr className="border-b border-line"><td className="py-2 pr-4">Costi variabili diretti</td><td className="py-2 pr-4 text-right">− 98.000 €</td><td className="py-2 text-right">− 98.000 €</td></tr>
+            <tr className="border-b border-line font-semibold text-navy-900"><td className="py-2 pr-4">Margine di contribuzione</td><td className="py-2 pr-4 text-right">22.000 € (18,3%)</td><td className="py-2 text-right">22.000 € (18,3%)</td></tr>
+            <tr className="border-b border-line"><td className="py-2 pr-4">Come si carica la struttura</td><td className="py-2 pr-4 text-right">180.000 ÷ 1.500.000 = 12% dei ricavi</td><td className="py-2 text-right">180.000 ÷ 12.000 h = 15 € l'ora</td></tr>
+            <tr className="border-b border-line"><td className="py-2 pr-4">Quota di struttura della commessa</td><td className="py-2 pr-4 text-right">− 14.400 €</td><td className="py-2 text-right">− 15.000 €</td></tr>
+            <tr className="font-semibold text-navy-900"><td className="py-2 pr-4">Margine pieno di commessa</td><td className="py-2 pr-4 text-right">7.600 € (6,3%)</td><td className="py-2 text-right">7.000 € (5,8%)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Il cantiere contribuisce con 22.000 €, ma caricata la struttura gliene restano 7.000-7.600:
+        circa un terzo. Qui i due metodi danno quasi lo stesso risultato perché la manodopera pesa sul
+        cantiere come sulla media dell'impresa. Su un lavoro fatto quasi tutto di materiale o di
+        subappalto la quota sui ricavi carica troppo, quella sulle ore troppo poco: se i due margini
+        pieni si allontanano molto, è il segnale che quella commessa usa la struttura in modo diverso
+        dalle altre.
+      </p>
+      <p>
+        Il calcolo è nel file{" "}
+        <a href="/download/esempio-margine-commessa-numeri-in-edilizia.xlsx" download>
+          Esempio margine di commessa (Excel)
+        </a>
+        , con le formule a vista: sostituisci le celle gialle con i numeri di un tuo cantiere. Per il
+        budget dell'intero lavoro c'è il{" "}
+        <Link href="/strumenti/template-budget-cantiere">template di budget di cantiere</Link>.
+      </p>
+
       <h2>Perché è così utile decidere</h2>
       <ul>
         <li><strong>Accettare o rifiutare un lavoro</strong>: contribuzione positiva = aiuta comunque a coprire i fissi; negativa = li peggiora.</li>

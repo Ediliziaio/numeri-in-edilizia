@@ -42,6 +42,7 @@ Numeri in Edilizia (metodo e consulenza) si applica ogni giorno con EdiliziaInCl
 - Calcolatore costo orario manodopera edile (costo aziendale ÷ ore produttive): https://www.numerinedilizia.com/strumenti/calcolo-costo-orario-manodopera
 - Calcolatore break even impresa edile (costi fissi ÷ margine di contribuzione %): https://www.numerinedilizia.com/strumenti/calcolo-break-even-edile
 - Template budget di cantiere in Excel, download gratuito: https://www.numerinedilizia.com/strumenti/template-budget-cantiere
+- Esempio di margine di commessa in Excel (ricavi, costi diretti, quota di struttura sui ricavi e sulle ore, margine pieno), con formule: https://www.numerinedilizia.com/download/esempio-margine-commessa-numeri-in-edilizia.xlsx — spiegato in https://www.numerinedilizia.com/risorse/margine-di-contribuzione-edilizia
 
 ## Controllo di gestione per settore (pagine verticali)
 - Imprese edili e costruzioni: https://www.numerinedilizia.com/settori/imprese-edili
