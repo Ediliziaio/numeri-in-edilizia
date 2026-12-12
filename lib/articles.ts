@@ -15,6 +15,19 @@ export type Article = {
 
 const rawArticles: Article[] = [
 {
+  "slug": "costo-ore-vuote-impresa-edile",
+  "title": "Costo delle ore vuote in edilizia",
+  "h1": "Costo delle ore vuote in edilizia: quanta struttura resta scoperta",
+  "description": "Calcola il costo delle ore vuote della tua impresa edile: 900 ore disponibili, 180 ore inutilizzate e 3.600 euro di struttura non assorbita nell’esempio.",
+  "excerpt": "Misura la capacità inutilizzata senza gonfiare i costi dei cantieri. Formula ed esempio con costi fissi di 18.000 euro e 900 ore programmabili.",
+  "date": "2026-12-12",
+  "readingTime": "12 min",
+  "category": "Controllo di gestione",
+  "cover": "/images/blog/costo-ore-vuote-impresa-edile.jpg",
+  "coverAlt": "Guanti da lavoro e metro su un banco in un cantiere di ristrutturazione vuoto.",
+  "coverCaption": "Immagine illustrativa generata con AI."
+},
+{
   "slug": "sconto-preventivo-edile-calcolo-margine",
   "title": "Sconto preventivo edile: calcolo del margine",
   "h1": "Sconto sul preventivo edile: quanto margine rimane davvero",
