@@ -15,6 +15,19 @@ export type Article = {
 
 const rawArticles: Article[] = [
 {
+  "slug": "ripartire-costi-indiretti-due-cantieri",
+  "title": "Costi indiretti: ripartirli fra cantieri",
+  "h1": "Come ripartire i costi indiretti fra due cantieri",
+  "description": "Ripartisci i costi indiretti fra due cantieri: ore di squadra, ricavi o due basi. Caso da 9.000 euro con formule e verifica sul margine.",
+  "excerpt": "Le stesse spese possono cambiare la classifica di due lavori. Confronta tre criteri su 9.000 euro fra logistica e coordinamento tecnico.",
+  "date": "2026-12-12",
+  "readingTime": "12 min",
+  "category": "Controllo di gestione",
+  "cover": "/images/blog/ripartire-costi-indiretti-due-cantieri.jpg",
+  "coverAlt": "Due pile di schede su un banco con calcolatrice, metro e attrezzature da cantiere sullo sfondo.",
+  "coverCaption": "Immagine illustrativa generata con AI."
+},
+{
   "slug": "costo-ore-vuote-impresa-edile",
   "title": "Costo delle ore vuote in edilizia",
   "h1": "Costo delle ore vuote in edilizia: quanta struttura resta scoperta",
