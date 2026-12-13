@@ -15,6 +15,19 @@ export type Article = {
 
 const rawArticles: Article[] = [
 {
+  "slug": "giornate-squadra-pareggio-costi-fissi",
+  "title": "Giornate di squadra: coprire i costi fissi",
+  "h1": "Quante giornate di squadra servono per coprire i costi fissi?",
+  "description": "Calcola il pareggio mensile di una squadra edile con più lavorazioni. Due piani da 20 giornate, soglia da 12.000 euro e prove di sensibilità.",
+  "excerpt": "Venti giorni pieni non garantiscono il pareggio. Confronta posa e riprese, calcola il mix minimo e verifica cosa succede se due giornate slittano.",
+  "date": "2026-12-13",
+  "readingTime": "12 min",
+  "category": "Controllo di gestione",
+  "cover": "/images/blog/giornate-squadra-pareggio-costi-fissi.jpg",
+  "coverAlt": "Calcolatrice, matita e agenda cartacea accanto a caschi da lavoro in un ufficio di cantiere.",
+  "coverCaption": "Immagine illustrativa generata con AI."
+},
+{
   "slug": "sal-ritardo-soglia-cassa-cantiere",
   "title": "SAL in ritardo: il limite di cassa",
   "h1": "Incasso del SAL in ritardo: quanti giorni regge la cassa del cantiere?",
