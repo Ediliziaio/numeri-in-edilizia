@@ -15,6 +15,19 @@ export type Article = {
 
 const rawArticles: Article[] = [
 {
+  "slug": "sal-ritardo-soglia-cassa-cantiere",
+  "title": "SAL in ritardo: il limite di cassa",
+  "h1": "Incasso del SAL in ritardo: quanti giorni regge la cassa del cantiere?",
+  "description": "Sposta l’incasso del SAL e calcola il primo giorno sotto soglia: calendario, saldo minimo e prova con pagamento parziale in un caso da 18.000 euro.",
+  "excerpt": "Lo stesso saldo a fine mese può nascondere giorni in rosso. Calcola l’ultima data utile per un SAL con tre ritardi e un pagamento parziale.",
+  "date": "2026-12-13",
+  "readingTime": "12 min",
+  "category": "Controllo di gestione",
+  "cover": "/images/blog/sal-ritardo-soglia-cassa-cantiere.jpg",
+  "coverAlt": "Mani con una matita e uno scadenziario sul tavolo di un ufficio di cantiere.",
+  "coverCaption": "Immagine illustrativa generata con AI."
+},
+{
   "slug": "ripartire-costi-indiretti-due-cantieri",
   "title": "Costi indiretti: ripartirli fra cantieri",
   "h1": "Come ripartire i costi indiretti fra due cantieri",
