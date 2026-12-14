@@ -15,6 +15,19 @@ export type Article = {
 
 const rawArticles: Article[] = [
 {
+  "slug": "miniescavatore-noleggio-o-acquisto",
+  "title": "Miniescavatore: noleggio o acquisto?",
+  "h1": "Miniescavatore: quando il noleggio conviene più dell’acquisto?",
+  "description": "Calcola quando conviene comprare un miniescavatore: costi fissi, impiego a giornata, valore residuo e confronto con la tariffa di noleggio.",
+  "excerpt": "Quanti giorni di lavoro servono per giustificare l’acquisto? Una simulazione con tre livelli d’impiego e due prove sulle ipotesi.",
+  "date": "2026-12-14",
+  "readingTime": "12 min",
+  "category": "Controllo di gestione",
+  "cover": "/images/blog/miniescavatore-noleggio-o-acquisto.png",
+  "coverAlt": "Miniescavatore fermo nel piazzale di un’officina edile.",
+  "coverCaption": "Immagine illustrativa generata con IA: non rappresenta una macchina in vendita."
+},
+{
   "slug": "fornitura-urgente-cantiere-costo-attesa",
   "title": "Fornitura urgente: costo o attesa?",
   "h1": "Fornitura urgente in cantiere: quando costa meno che aspettare?",
