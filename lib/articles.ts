@@ -15,6 +15,19 @@ export type Article = {
 
 const rawArticles: Article[] = [
 {
+  "slug": "fornitura-urgente-cantiere-costo-attesa",
+  "title": "Fornitura urgente: costo o attesa?",
+  "h1": "Fornitura urgente in cantiere: quando costa meno che aspettare?",
+  "description": "Confronta il costo di una fornitura urgente con attesa e riprogrammazione del cantiere. Esempio verificabile, soglia e controllo sui costi doppi.",
+  "excerpt": "Il prezzo rapido non basta: confronta attesa ferma, nuova sequenza e consegna parziale sullo stesso lavoro. Con euro e numeri ipotetici.",
+  "date": "2026-12-14",
+  "readingTime": "12 min",
+  "category": "Controllo di gestione",
+  "cover": "/images/blog/fornitura-urgente-cantiere-costo-attesa.jpg",
+  "coverAlt": "Cassette di ferramenta su un banco di cantiere, con un furgone sfocato sullo sfondo.",
+  "coverCaption": "Immagine illustrativa generata con IA: non documenta una consegna reale."
+},
+{
   "slug": "giornate-squadra-pareggio-costi-fissi",
   "title": "Giornate di squadra: coprire i costi fissi",
   "h1": "Quante giornate di squadra servono per coprire i costi fissi?",
