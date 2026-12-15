@@ -15,6 +15,19 @@ export type Article = {
 
 const rawArticles: Article[] = [
 {
+  "slug": "ritiro-materiali-consegna-fornitore-costo",
+  "title": "Ritiro materiali o consegna: costi",
+  "h1": "Ritiro dei materiali col furgone o consegna del fornitore: quale costa meno?",
+  "description": "Confronta consegna del fornitore, ritiro col furgone e deviazione su un giro previsto. Calcola chilometri, ore e soglia di pareggio.",
+  "excerpt": "Un viaggio dedicato costa quasi quanto la consegna; su un giro già previsto il ritiro cambia conto. Esempio verificabile, con tre alternative.",
+  "date": "2026-12-15",
+  "readingTime": "12 min",
+  "category": "Controllo di gestione",
+  "cover": "/images/blog/ritiro-materiali-consegna-fornitore-costo.jpg",
+  "coverAlt": "Furgone con colli da lavoro all’interno, fermo davanti a un deposito di materiali.",
+  "coverCaption": "Immagine illustrativa generata con IA: non documenta un ritiro reale."
+},
+{
   "slug": "miniescavatore-noleggio-o-acquisto",
   "title": "Miniescavatore: noleggio o acquisto?",
   "h1": "Miniescavatore: quando il noleggio conviene più dell’acquisto?",
