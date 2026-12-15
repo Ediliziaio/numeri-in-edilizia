@@ -15,6 +15,19 @@ export type Article = {
 
 const rawArticles: Article[] = [
 {
+  "slug": "costo-rilavorazione-cantiere-rifacimento",
+  "title": "Costo rilavorazione di cantiere",
+  "h1": "Quanto costa rifare una lavorazione edile? Correggere subito o tornare",
+  "description": "Calcola il costo aggiuntivo di una rilavorazione edile. Esempio: correggere con la squadra già in cantiere oppure organizzare un secondo accesso.",
+  "excerpt": "Un esempio riproducibile per confrontare due correzioni equivalenti, senza confondere costo già sostenuto, rientro e attività da spostare.",
+  "date": "2026-12-15",
+  "readingTime": "12 min",
+  "category": "Controllo di gestione",
+  "cover": "/images/blog/costo-rilavorazione-cantiere-rifacimento.jpg",
+  "coverAlt": "Parete di un interno in ristrutturazione e attrezzi appoggiati vicino alla zona di lavoro.",
+  "coverCaption": "Immagine illustrativa generata con IA: non documenta un cantiere o un intervento reale."
+},
+{
   "slug": "ritiro-materiali-consegna-fornitore-costo",
   "title": "Ritiro materiali o consegna: costi",
   "h1": "Ritiro dei materiali col furgone o consegna del fornitore: quale costa meno?",
