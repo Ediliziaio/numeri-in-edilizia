@@ -15,6 +15,19 @@ export type Article = {
 
 const rawArticles: Article[] = [
   {
+    "slug": "comprare-noleggiare-miniescavatore-giorni",
+    "title": "Comprare o noleggiare un miniescavatore",
+    "h1": "Comprare o noleggiare un miniescavatore? Calcola quanti giorni servono",
+    "description": "Calcola quando conviene comprare o noleggiare un miniescavatore: costo annuo, valore residuo e giornate davvero sostituibili, con esempio.",
+    "excerpt": "Il prezzo diviso per la tariffa non è il pareggio. Confronta il costo di possesso con le giornate utili, e prova quanto cambia con meno lavoro o rivendita.",
+    "date": "2026-12-16",
+    "readingTime": "12 min",
+    "category": "Controllo di gestione",
+    "cover": "/images/blog/comprare-noleggiare-miniescavatore-giorni.jpg",
+    "coverAlt": "Miniescavatore parcheggiato in un piccolo cantiere.",
+    "coverCaption": "Immagine illustrativa generata con IA: non documenta un cantiere reale."
+  },
+  {
     "slug": "margine-ora-tecnico-commesse-agenda",
     "title": "Margine per ora del tecnico",
     "h1": "Margine per ora del tecnico: quali commesse accettare quando l’agenda è piena?",
