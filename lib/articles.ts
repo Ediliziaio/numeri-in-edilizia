@@ -14,6 +14,19 @@ export type Article = {
 };
 
 const rawArticles: Article[] = [
+  {
+    "slug": "margine-ora-tecnico-commesse-agenda",
+    "title": "Margine per ora del tecnico",
+    "h1": "Margine per ora del tecnico: quali commesse accettare quando l’agenda è piena?",
+    "description": "Confronta le commesse quando le ore del tecnico non bastano: contributo per ora, combinazioni fattibili e valore di un’ora aggiuntiva.",
+    "excerpt": "Con dodici ore libere, la classifica per margine orario non basta: prova quali commesse entrano insieme e quantifica l’alternativa.",
+    "date": "2026-12-16",
+    "readingTime": "12 min",
+    "category": "Controllo di gestione",
+    "cover": "/images/blog/margine-ora-tecnico-commesse-agenda.jpg",
+    "coverAlt": "Agenda settimanale, planimetria e misuratore sul tavolo di un ufficio di cantiere.",
+    "coverCaption": "Immagine illustrativa generata con IA: non documenta un cantiere reale."
+  },
 {
   "slug": "costo-rilavorazione-cantiere-rifacimento",
   "title": "Costo rilavorazione di cantiere",
