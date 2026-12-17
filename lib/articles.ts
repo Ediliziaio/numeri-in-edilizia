@@ -15,6 +15,19 @@ export type Article = {
 
 const rawArticles: Article[] = [
   {
+    "slug": "acquisto-anticipato-materiali-secondo-cantiere",
+    "title": "Acquisto anticipato di materiali edili",
+    "h1": "Acquisto anticipato di materiali: quando conviene comprare per due cantieri?",
+    "description": "Confronta due ordini con un acquisto anticipato: costo evitato, soglia in pezzi, materiale residuo e impatto sulle scadenze di cassa.",
+    "excerpt": "Lo sconto sui materiali basta? Calcola quanti pezzi deve assorbire il secondo lavoro e quando puoi sostenere l’uscita di cassa.",
+    "date": "2026-12-17",
+    "readingTime": "12 min",
+    "category": "Controllo di gestione",
+    "cover": "/images/blog/acquisto-anticipato-materiali-secondo-cantiere.jpg",
+    "coverAlt": "Scatole di materiale in un magazzino edile e una mano che verifica la quantità su un foglio.",
+    "coverCaption": "Immagine illustrativa generata con IA: non documenta un magazzino reale."
+  },
+  {
     "slug": "noleggio-mezzo-fermo-tra-due-cantieri",
     "title": "Noleggio fermo tra due cantieri",
     "h1": "Noleggio fermo tra due cantieri: conviene tenere il mezzo o restituirlo?",
