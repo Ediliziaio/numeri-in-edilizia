@@ -15,6 +15,19 @@ export type Article = {
 
 const rawArticles: Article[] = [
   {
+    "slug": "noleggio-mezzo-fermo-tra-due-cantieri",
+    "title": "Noleggio fermo tra due cantieri",
+    "h1": "Noleggio fermo tra due cantieri: conviene tenere il mezzo o restituirlo?",
+    "description": "Confronta il canone evitabile durante un fermo con ritiro e nuova consegna. Caso numerico per calcolare il costo reale per giorno produttivo.",
+    "excerpt": "Quattro giorni di pausa: tieni il mezzo oppure paghi ritiro e nuova consegna? Ecco il calcolo per decidere e per leggere il consuntivo.",
+    "date": "2026-12-17",
+    "readingTime": "12 min",
+    "category": "Controllo di gestione",
+    "cover": "/images/blog/noleggio-mezzo-fermo-tra-due-cantieri.jpg",
+    "coverAlt": "Miniescavatore fermo vicino a un edificio in costruzione, con registro e calcolatrice in primo piano.",
+    "coverCaption": "Immagine illustrativa generata con IA: non documenta un cantiere reale."
+  },
+  {
     "slug": "margine-ora-tecnico-commesse-agenda",
     "title": "Margine per ora del tecnico",
     "h1": "Margine per ora del tecnico: quali commesse accettare quando l’agenda è piena?",
