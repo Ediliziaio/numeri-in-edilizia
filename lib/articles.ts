@@ -15,6 +15,19 @@ export type Article = {
 
 const rawArticles: Article[] = [
   {
+    "slug": "chiusura-settimanale-cassa-edilizia-residui",
+    "title": "Chiusura settimanale della cassa in edilizia",
+    "h1": "Chiusura settimanale della cassa in edilizia: aggiorna i residui senza doppioni",
+    "description": "Riconcilia banca e previsioni, riporta solo i residui e trova il minimo di cassa tra due scadenze. Esempio verificabile per imprese edili.",
+    "excerpt": "Il saldo finale può coincidere anche quando saltano incassi e pagamenti. Parti dalla banca e porta nello scadenziario soltanto il residuo.",
+    "date": "2026-12-18",
+    "readingTime": "12 min",
+    "category": "Controllo di gestione",
+    "cover": "/images/blog/chiusura-settimanale-cassa-edilizia-residui.jpg",
+    "coverAlt": "Una calcolatrice, un’agenda e una busta su un tavolo di lavoro con il cantiere sullo sfondo.",
+    "coverCaption": "Immagine illustrativa generata con IA: non documenta un cantiere reale."
+  },
+  {
     "slug": "soglia-subappalto-ore-liberate",
     "title": "Subappalto: soglia delle ore liberate",
     "h1": "Quanto puoi pagare un subappalto per liberare ore di squadra?",
