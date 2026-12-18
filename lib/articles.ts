@@ -15,6 +15,19 @@ export type Article = {
 
 const rawArticles: Article[] = [
   {
+    "slug": "soglia-subappalto-ore-liberate",
+    "title": "Subappalto: soglia delle ore liberate",
+    "h1": "Quanto puoi pagare un subappalto per liberare ore di squadra?",
+    "description": "Confronta squadra interna e subappalto: costi che cambiano, ore riutilizzabili, soglia di convenienza ed esempio numerico per il cantiere.",
+    "excerpt": "Affidare un lotto costa 1.400 euro in più, ma può salvare un altro intervento. Calcola la soglia prima di impegnare la squadra.",
+    "date": "2026-12-18",
+    "readingTime": "12 min",
+    "category": "Controllo di gestione",
+    "cover": "/images/blog/soglia-subappalto-ore-liberate.jpg",
+    "coverAlt": "Campioni di pareti a secco e due cartelle di lavoro su un banco di cantiere.",
+    "coverCaption": "Immagine illustrativa generata con IA: non documenta un cantiere reale."
+  },
+  {
     "slug": "acquisto-anticipato-materiali-secondo-cantiere",
     "title": "Acquisto anticipato di materiali edili",
     "h1": "Acquisto anticipato di materiali: quando conviene comprare per due cantieri?",
