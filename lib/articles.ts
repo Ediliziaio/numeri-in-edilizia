@@ -15,6 +15,19 @@ export type Article = {
 
 const rawArticles: Article[] = [
   {
+    "slug": "costo-materiale-gia-magazzino-cantiere",
+    "title": "Costo del materiale già a magazzino",
+    "h1": "Quanto costa usare in cantiere il materiale già a magazzino?",
+    "description": "Valuta i materiali già pagati: confronta reintegro, ritiro alternativo e movimentazione. Esempio verificabile su diciotto confezioni.",
+    "excerpt": "Usare la scorta già pagata non è sempre la scelta più economica: dipende da ciò a cui rinunci e da quanto costa sostituirla.",
+    "date": "2026-12-19",
+    "readingTime": "12 min",
+    "category": "Controllo di gestione",
+    "cover": "/images/blog/costo-materiale-gia-magazzino-cantiere.jpg",
+    "coverAlt": "Mani spostano una pila di piastrelle tra due scomparti separati da un divisorio arancione.",
+    "coverCaption": "Immagine illustrativa generata con IA: non documenta un magazzino reale."
+  },
+  {
     "slug": "costo-controllo-preventivo-rilavorazioni-cantiere",
     "title": "Costo del controllo preventivo in cantiere",
     "h1": "Controllo preventivo in cantiere: quando conviene per evitare rilavorazioni?",
