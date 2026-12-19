@@ -15,6 +15,19 @@ export type Article = {
 
 const rawArticles: Article[] = [
   {
+    "slug": "costo-controllo-preventivo-rilavorazioni-cantiere",
+    "title": "Costo del controllo preventivo in cantiere",
+    "h1": "Controllo preventivo in cantiere: quando conviene per evitare rilavorazioni?",
+    "description": "Confronta il costo della prova sul primo pezzo con le rilavorazioni evitabili. Soglia di convenienza ed esempio su venti bagni simili.",
+    "excerpt": "Un controllo da 420 euro si ripaga se evita tre interventi da 195. Come stimare quante rilavorazioni puoi davvero fermare prima di ripetere il lotto.",
+    "date": "2026-12-19",
+    "readingTime": "12 min",
+    "category": "Controllo di gestione",
+    "cover": "/images/blog/costo-controllo-preventivo-rilavorazioni-cantiere.jpg",
+    "coverAlt": "Due campioni di battiscopa ceramico confrontati sul raccordo con uno stipite non finito.",
+    "coverCaption": "Immagine illustrativa generata con IA: non documenta un cantiere reale."
+  },
+  {
     "slug": "chiusura-settimanale-cassa-edilizia-residui",
     "title": "Chiusura settimanale della cassa in edilizia",
     "h1": "Chiusura settimanale della cassa in edilizia: aggiorna i residui senza doppioni",
