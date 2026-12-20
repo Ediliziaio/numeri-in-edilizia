@@ -15,6 +15,19 @@ export type Article = {
 
 const rawArticles: Article[] = [
   {
+    "slug": "sconto-pagamento-anticipato-fornitore-edilizia",
+    "date": "2026-12-20",
+    "readingTime": "12 min",
+    "category": "Controllo di gestione",
+    "cover": "/images/blog/sconto-pagamento-anticipato-fornitore-edilizia.jpg",
+    "coverCaption": "Immagine illustrativa generata con IA: non documenta un fornitore o una commessa reale.",
+    "h1": "Sconto per pagamento anticipato del fornitore: quando conviene in edilizia?",
+    "title": "Sconto fornitore per pagamento anticipato",
+    "description": "Calcola se conviene pagare prima un fornitore edile: sconto effettivo, giorni anticipati, costo finanziario e riserva di cassa, con esempio.",
+    "excerpt": "Uno sconto sulla fattura non basta: confronta gli euro risparmiati con il costo dell’anticipo e verifica quanta cassa rimane alle prossime scadenze.",
+    "coverAlt": "Una mano sposta una di due buste chiare su un piano scuro, accanto a un campione di calcestruzzo."
+  },
+  {
     "slug": "consegna-unica-frazionata-cantiere-costo",
     "title": "Costo della consegna unica o frazionata",
     "h1": "Consegna unica o frazionata in cantiere: come confrontare i costi",
