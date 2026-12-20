@@ -15,6 +15,19 @@ export type Article = {
 
 const rawArticles: Article[] = [
   {
+    "slug": "consegna-unica-frazionata-cantiere-costo",
+    "title": "Costo della consegna unica o frazionata",
+    "h1": "Consegna unica o frazionata in cantiere: come confrontare i costi",
+    "description": "Confronta consegna unica e frazionata dei materiali in cantiere: costo dei viaggi, deposito, movimentazione, soglia di pareggio e date di pagamento.",
+    "excerpt": "Un secondo viaggio può costare meno del deposito provvisorio. Confronta le spese che cambiano e separa il costo della commessa dalle uscite di cassa.",
+    "date": "2026-12-20",
+    "readingTime": "12 min",
+    "category": "Controllo di gestione",
+    "cover": "/images/blog/consegna-unica-frazionata-cantiere-costo.jpg",
+    "coverAlt": "Un pallet di confezioni accanto a uno spazio di deposito ancora libero, vicino all’accesso del cantiere.",
+    "coverCaption": "Immagine illustrativa generata con IA: non documenta un cantiere reale."
+  },
+  {
     "slug": "costo-materiale-gia-magazzino-cantiere",
     "title": "Costo del materiale già a magazzino",
     "h1": "Quanto costa usare in cantiere il materiale già a magazzino?",
