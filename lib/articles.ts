@@ -15,6 +15,19 @@ export type Article = {
 
 const rawArticles: Article[] = [
   {
+    "slug": "punto-riordino-consumabili-cantiere",
+    "title": "Punto di riordino dei consumabili in edilizia",
+    "h1": "Consumabili di cantiere: come calcolare il punto di riordino",
+    "description": "Calcola quando riordinare i consumabili condivisi fra cantieri: domanda nei giorni di consegna, scorta di sicurezza, impegni e costo delle urgenze.",
+    "excerpt": "Distingui la soglia per riordinare dalla quantità da comprare. Un esempio mostra come considerare scorte, prelievi e arrivi senza contarli due volte.",
+    "date": "2026-12-21",
+    "readingTime": "11 min",
+    "category": "Controllo di gestione",
+    "cover": "/images/blog/punto-riordino-consumabili-cantiere.jpg",
+    "coverAlt": "Contenitori da magazzino con rondelle metalliche su un ripiano.",
+    "coverCaption": "Immagine illustrativa generata con IA: non documenta un magazzino reale."
+  },
+  {
     "slug": "prezzo-minimo-uscita-piccolo-lavoro-edile",
     "title": "Prezzo minimo di uscita per un piccolo lavoro edile",
     "h1": "Piccolo lavoro edile: come calcolare il prezzo minimo di uscita",
