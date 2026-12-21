@@ -15,6 +15,19 @@ export type Article = {
 
 const rawArticles: Article[] = [
   {
+    "slug": "prezzo-minimo-uscita-piccolo-lavoro-edile",
+    "title": "Prezzo minimo di uscita per un piccolo lavoro edile",
+    "h1": "Piccolo lavoro edile: come calcolare il prezzo minimo di uscita",
+    "description": "Calcola il prezzo minimo di un piccolo intervento edile partendo da ore, trasferta e materiali. Verifica quanto cambia se serve una seconda visita.",
+    "excerpt": "Un esempio mostra come confrontare il prezzo minimo di una piccola uscita con quello necessario quando si aggiunge una seconda visita.",
+    "date": "2026-12-21",
+    "readingTime": "11 min",
+    "category": "Controllo di gestione",
+    "cover": "/images/blog/prezzo-minimo-uscita-piccolo-lavoro-edile.jpg",
+    "coverAlt": "Cassetta degli attrezzi pronta accanto alla ruota di un furgone bianco.",
+    "coverCaption": "Immagine illustrativa generata con IA: non documenta un cantiere reale."
+  },
+  {
     "slug": "sconto-pagamento-anticipato-fornitore-edilizia",
     "date": "2026-12-20",
     "readingTime": "12 min",
