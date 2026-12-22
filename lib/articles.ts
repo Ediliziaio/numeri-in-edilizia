@@ -15,6 +15,19 @@ export type Article = {
 
 const rawArticles: Article[] = [
   {
+    "slug": "materiale-danneggiato-cantiere-costo-reso",
+    "title": "Costo del materiale danneggiato in cantiere",
+    "h1": "Materiale danneggiato in cantiere: quanto costa sostituirlo?",
+    "description": "Calcola il costo del materiale danneggiato confrontando sostituzione e nuovo acquisto con accredito; separa margine, resi, documenti e cassa.",
+    "excerpt": "Calcola quanto resta nella commessa dopo il reso: sostituzione senza addebito o nuovo acquisto con accredito, senza confondere recupero previsto e cassa.",
+    "date": "2026-12-22",
+    "readingTime": "12 min",
+    "category": "Controllo di gestione",
+    "cover": "/images/blog/materiale-danneggiato-cantiere-costo-reso.jpg",
+    "coverAlt": "Piastrelle danneggiate in una scatola aperta accanto a confezioni integre in un magazzino.",
+    "coverCaption": "Immagine illustrativa generata con IA: non documenta una consegna reale."
+  },
+  {
     "slug": "punto-riordino-consumabili-cantiere",
     "title": "Punto di riordino dei consumabili in edilizia",
     "h1": "Consumabili di cantiere: come calcolare il punto di riordino",
