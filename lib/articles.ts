@@ -15,6 +15,19 @@ export type Article = {
 
 const rawArticles: Article[] = [
   {
+    "slug": "premio-annuale-fornitore-soglia-acquisti-edilizia",
+    "title": "Premio annuale del fornitore in edilizia",
+    "h1": "Premio di fine anno del fornitore: conviene raggiungere la soglia d'acquisto?",
+    "description": "Calcola il premio annuale sugli acquisti edili: sconto retroattivo o a scaglioni, costo dell’ultimo ordine, fabbisogno di cassa e soglia.",
+    "excerpt": "Lo stesso ordine da 5.000 euro può aumentare il premio di 2.070 euro oppure 70. Confronta la differenza, il costo incrementale e la liquidità.",
+    "date": "2026-12-22",
+    "readingTime": "12 min",
+    "category": "Controllo di gestione",
+    "cover": "/images/blog/premio-annuale-fornitore-soglia-acquisti-edilizia.jpg",
+    "coverAlt": "Calcolatrice, cartelle di acquisto e fogli su un tavolo di ufficio accanto a un campione di laterizio.",
+    "coverCaption": "Immagine illustrativa generata con IA: non documenta un'impresa o un accordo reale."
+  },
+  {
     "slug": "materiale-danneggiato-cantiere-costo-reso",
     "title": "Costo del materiale danneggiato in cantiere",
     "h1": "Materiale danneggiato in cantiere: quanto costa sostituirlo?",
