@@ -68,7 +68,6 @@ export default function PrezzoMinimoUscitaPage() {
         </nav>
         <span className="eyebrow">{article.category}</span>
         <h1 className="mt-4 text-[2.2rem] font-extrabold leading-[1.05] sm:text-[3rem]">{title}</h1>
-        <p className="mt-3 text-sm text-muted" role="note">Testo generato con intelligenza artificiale.</p>
         <p className="mt-5 text-lg text-muted">{article.excerpt}</p>
         <p className="mt-4 text-sm text-muted">
           di <Link href="/chi-sono" rel="author" className="font-semibold text-navy-900">{byline}</Link>
