@@ -15,6 +15,19 @@ export type Article = {
 
 const rawArticles: Article[] = [
   {
+    "slug": "incassi-carta-commissioni-pos-accredito",
+    "title": "Incassi POS: commissioni e accredito netto",
+    "h1": "Incassi con carta: quanto resta dopo le commissioni del POS?",
+    "description": "Calcola il netto incassato con carta in edilizia: commissioni POS, rimborsi, accrediti cumulativi, data bancaria e residuo cliente con esempi.",
+    "excerpt": "2.500 euro di pagamenti, 28,10 di commissioni e altre detrazioni: ricostruisci l’accredito reale senza confondere il saldo del cliente con la banca.",
+    "date": "2026-12-23",
+    "readingTime": "13 min",
+    "category": "Controllo di gestione",
+    "cover": "/images/blog/incassi-carta-commissioni-pos-accredito.jpg",
+    "coverAlt": "Terminale POS, registro cartaceo e campione di serramento su un banco di showroom.",
+    "coverCaption": "Immagine illustrativa generata con IA: non documenta uno showroom o una transazione reali."
+  },
+  {
     "slug": "costo-interventi-garanzia-dopo-consegna",
     "title": "Costo interventi in garanzia dopo consegna",
     "h1": "Quanto costano gli interventi in garanzia dopo la consegna?",
