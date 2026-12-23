@@ -15,6 +15,19 @@ export type Article = {
 
 const rawArticles: Article[] = [
   {
+    "slug": "costo-interventi-garanzia-dopo-consegna",
+    "title": "Costo interventi in garanzia dopo consegna",
+    "h1": "Quanto costano gli interventi in garanzia dopo la consegna?",
+    "description": "Calcola i costi di assistenza post consegna in edilizia: ricambi, ore, trasferte, recuperi e budget di capacità, con un esempio su quaranta lavori.",
+    "excerpt": "Sei richieste dopo quaranta consegne valgono 1.920 euro nell’esempio. Misura il costo per consegna, le visite ripetute e la capacità necessaria.",
+    "date": "2026-12-23",
+    "readingTime": "13 min",
+    "category": "Controllo di gestione",
+    "cover": "/images/blog/costo-interventi-garanzia-dopo-consegna.jpg",
+    "coverAlt": "Mano di un tecnico accanto a componenti di ricambio di un serramento su un davanzale.",
+    "coverCaption": "Immagine illustrativa generata con IA: non documenta un intervento di assistenza reale."
+  },
+  {
     "slug": "premio-annuale-fornitore-soglia-acquisti-edilizia",
     "title": "Premio annuale del fornitore in edilizia",
     "h1": "Premio di fine anno del fornitore: conviene raggiungere la soglia d'acquisto?",
