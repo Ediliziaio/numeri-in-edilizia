@@ -15,6 +15,19 @@ export type Article = {
 
 const rawArticles: Article[] = [
   {
+    "slug": "costo-imballaggi-cantiere-pallet-recuperi",
+    "title": "Costo imballaggi e pallet in cantiere",
+    "h1": "Quanto incidono imballaggi, recuperi e smaltimento sul costo dei materiali di cantiere?",
+    "description": "Calcola il costo degli imballaggi edili: cauzioni pallet, recuperi, trasporto e gestione dei residui. Esempio verificabile, costo unitario e cassa.",
+    "excerpt": "Una fornitura da 4.800 euro può costarne 5.210 nell’esempio. Distingui gli imballaggi addebitati, i recuperi confermati e le spese di gestione.",
+    "date": "2026-12-24",
+    "readingTime": "13 min",
+    "category": "Controllo di gestione",
+    "cover": "/images/blog/costo-imballaggi-cantiere-pallet-recuperi.jpg",
+    "coverAlt": "Pallet in legno impilati accanto a rotoli di film e protezioni di cartone in un magazzino di materiali.",
+    "coverCaption": "Immagine illustrativa generata con IA: non documenta un magazzino o una consegna reali."
+  },
+  {
     "slug": "incassi-carta-commissioni-pos-accredito",
     "title": "Incassi POS: commissioni e accredito netto",
     "h1": "Incassi con carta: quanto resta dopo le commissioni del POS?",
