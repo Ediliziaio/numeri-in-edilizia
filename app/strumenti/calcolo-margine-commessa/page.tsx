@@ -89,7 +89,9 @@ export default function Page() {
       <section className="container-nie pb-8">
         <Reveal>
           <div className="mx-auto max-w-3xl">
-            <h2 className="text-2xl font-bold text-navy-900">Come leggere il risultato</h2>
+            <h2 className="text-2xl font-bold text-navy-900">Margine di commessa e ricarico in un esempio</h2>
+            <p className="mt-5 leading-relaxed">Su un lavoro da 50.000 € spendi 36.000 € di costi diretti e attribuisci 4.000 € di struttura. Restano 10.000 €. Il margine è il 20% dei ricavi (10.000 ÷ 50.000), mentre il ricarico è il 25% dei costi (10.000 ÷ 40.000).</p>
+            <p className="mt-3 leading-relaxed">Per ottenere il 20% di margine su 40.000 € di costi, dividi 40.000 per 0,80. Se invece aggiungi il 20% ai costi, il prezzo si ferma a 48.000 € e il margine scende al 16,67%.</p>
             <div className="mt-5 space-y-4 text-muted leading-relaxed">
               <p>
                 Il calcolo segue lo schema del conto di commessa:{" "}
